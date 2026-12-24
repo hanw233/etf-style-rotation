@@ -1,0 +1,13 @@
+{
+  "name": "etf-style-rotation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A-share ETF close and style-rotation workbench",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "validate": "node scripts/validate-artifact.mjs",
+    "test": "npm run build && npm run validate && node src/check.mjs && node src/check-ui.mjs && node src/check-archive.mjs && node src/check-rotation.mjs"
+  },
+  "license": "MIT"
+}

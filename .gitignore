@@ -1,0 +1,6 @@
+dist/
+worker/
+site.tar.gz
+node_modules/
+.env
+*.log
